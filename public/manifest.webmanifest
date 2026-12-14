@@ -1,0 +1,24 @@
+{
+  "name": "€urrency",
+  "short_name": "€urrency",
+  "description": "Offline currency converter with 150+ currencies, favorites, history and local exchange rates.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0f14",
+  "theme_color": "#0b0f14",
+  "lang": "en",
+  "categories": ["finance", "utilities"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Convert", "url": "/", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Rates", "url": "/rates", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "History", "url": "/history", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
